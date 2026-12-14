@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-labelledby="title desc">
+<title id="title">Camadas da convicção</title>
+<desc id="desc">Quatro etapas: estabelecer a condição, fortalecer a crença, preservar a memória emocional e revelar a mudança.</desc>
+<rect width="1200" height="450" rx="28" fill="#0b1020"/>
+<text x="600" y="56" fill="#f8fafc" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">Como a convicção se constrói</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="54" y="142" width="240" height="168" rx="18" fill="#172554" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="174" cy="178" r="20" fill="#60a5fa"/><text x="174" y="185" fill="#0b1020" font-size="20" font-weight="700">1</text>
+<text x="174" y="230" fill="#dbeafe" font-size="22" font-weight="700">ESTABELECER</text>
+<text x="174" y="264" fill="#cbd5e1" font-size="16">O que o público</text><text x="174" y="286" fill="#cbd5e1" font-size="16">precisa acreditar?</text>
+<rect x="350" y="142" width="240" height="168" rx="18" fill="#312e81" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="470" cy="178" r="20" fill="#a78bfa"/><text x="470" y="185" fill="#0b1020" font-size="20" font-weight="700">2</text>
+<text x="470" y="230" fill="#ede9fe" font-size="22" font-weight="700">FORTALECER</text>
+<text x="470" y="264" fill="#e2e8f0" font-size="16">Quais condições</text><text x="470" y="286" fill="#e2e8f0" font-size="16">tornam isso convincente?</text>
+<rect x="646" y="142" width="240" height="168" rx="18" fill="#134e4a" stroke="#5eead4" stroke-width="3"/>
+<circle cx="766" cy="178" r="20" fill="#5eead4"/><text x="766" y="185" fill="#0b1020" font-size="20" font-weight="700">3</text>
+<text x="766" y="230" fill="#ccfbf1" font-size="22" font-weight="700">PRESERVAR</text>
+<text x="766" y="264" fill="#e2e8f0" font-size="16">A memória emocional</text><text x="766" y="286" fill="#e2e8f0" font-size="16">continua viva?</text>
+<rect x="942" y="142" width="204" height="168" rx="18" fill="#422006" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="1044" cy="178" r="20" fill="#fbbf24"/><text x="1044" y="185" fill="#0b1020" font-size="20" font-weight="700">4</text>
+<text x="1044" y="230" fill="#fef3c7" font-size="22" font-weight="700">REVELAR</text>
+<text x="1044" y="264" fill="#e2e8f0" font-size="16">A mudança</text><text x="1044" y="286" fill="#e2e8f0" font-size="16">contradiz a condição?</text>
+<path d="M294 226 H343 M590 226 H639 M886 226 H935" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+<path d="M333 215 L345 226 L333 237 M629 215 L641 226 L629 237 M925 215 L937 226 L925 237" fill="none" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="378" fill="#94a3b8" font-size="17">A força da revelação depende da solidez do que veio antes.</text>
+</g>
+</svg>
