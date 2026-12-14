@@ -81,10 +81,9 @@ A disposição dos objetos comunica relações mesmo quando o mágico não está
 
 A posição dos objetos deve contar a mesma história que a fala. Se o discurso diz que dois grupos estão separados, mas a disposição da mesa não deixa isso evidente, a apresentação envia sinais contraditórios.
 
-<figure>
-  <img src="assets/camadas-da-clareza.svg" alt="Quatro etapas para construir clareza: definir, interpretar, selecionar e facilitar." width="100%">
-  <figcaption>Clareza começa pela definição do efeito e continua na maneira como cada informação é apresentada.</figcaption>
-</figure>
+![Quatro etapas para construir clareza: definir, interpretar, selecionar e facilitar.](assets/camadas-da-clareza.svg)
+
+*Clareza começa pela definição do efeito e continua na maneira como cada informação é apresentada.*
 
 #### Mantenha visível o que precisa ser acompanhado
 
@@ -361,15 +360,13 @@ Procure uma maneira natural de tornar a condição principal mais visível. O re
 
 ---
 
-<figure>
-  <img src="assets/fluxo-da-experiencia.svg" alt="Relação entre método, efeito percebido, apresentação e experiência do público." width="100%">
-  <figcaption>O método, o efeito percebido e a apresentação se encontram na experiência que o público leva consigo.</figcaption>
-</figure>
+![Relação entre método, efeito percebido, apresentação e experiência do público.](assets/fluxo-da-experiencia.svg)
 
-<figure>
-  <img src="assets/camadas-da-conviccao.svg" alt="Etapas que ajudam a construir convicção: estabelecer, fortalecer, preservar e revelar." width="100%">
-  <figcaption>A convicção começa antes do momento mágico e precisa ser preservada até a revelação.</figcaption>
-</figure>
+*O método, o efeito percebido e a apresentação se encontram na experiência que o público leva consigo.*
+
+![Etapas que ajudam a construir convicção: estabelecer, fortalecer, preservar e revelar.](assets/camadas-da-conviccao.svg)
+
+*A convicção começa antes do momento mágico e precisa ser preservada até a revelação.*
 
 ## Para continuar
 
