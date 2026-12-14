@@ -1,97 +1,117 @@
-# ✨ Strong Magic — estudo em português (Brasil)
+# ✨ Strong Magic — caderno de estudo em português (Brasil)
 
 <div align="center">
-  <p><strong>Darwin Ortiz</strong></p>
-  <p><em>Creative Showmanship for the Close-Up Magician</em></p>
-  <p>Um guia de estudo sobre apresentação, impacto e experiência mágica no close-up.</p>
-  <p>
-    <img alt="Idioma: Português do Brasil" src="https://img.shields.io/badge/idioma-PT--BR-2563eb">
-    <img alt="Projeto independente" src="https://img.shields.io/badge/projeto-independente-6b7280">
-    <img alt="Material de estudo" src="https://img.shields.io/badge/conte%C3%BAdo-estudo%20e%20anota%C3%A7%C3%B5es-7c3aed">
-  </p>
+  <strong>Darwin Ortiz</strong><br>
+  <em>Creative Showmanship for the Close-Up Magician</em><br>
+  <sub>Estudo conceitual, análise e exemplos didáticos originais em PT-BR</sub>
+  <br><br>
+  ![Idioma](https://img.shields.io/badge/idioma-PT--BR-2563eb)
+  ![Formato](https://img.shields.io/badge/formato-caderno%20de%20estudo-7c3aed)
+  ![Projeto](https://img.shields.io/badge/projeto-independente-475569)
 </div>
 
 ---
 
-## 📖 Sobre este projeto
+## Sobre este caderno
 
-Este repositório reúne material de estudo em português brasileiro sobre **Strong Magic**, de **Darwin Ortiz**. O subtítulo pode ser traduzido como *Técnicas de apresentação criativa para o mágico de close-up*.
+Este repositório organiza um estudo em português brasileiro de **Strong Magic**, de **Darwin Ortiz**. A intenção é preservar a linha de raciocínio, os conceitos e a organização temática da obra, explicando-os com redação própria e exemplos didáticos novos.
 
-A proposta é tornar as ideias centrais da obra mais acessíveis a leitores brasileiros por meio de resumos autorais, comentários, explicações de conceitos e um glossário de termos usados na mágica.
+**Não é uma tradução literal nem uma edição oficial.** Em vez de reproduzir os parágrafos do livro, cada seção apresenta uma síntese analítica: o que o conceito significa, por que afeta a apresentação, como reconhecê-lo numa rotina e como praticá-lo.
 
-O livro trata a apresentação como uma habilidade que pode ser estudada e aperfeiçoada. Seu foco não está apenas no método ou na destreza técnica, mas também em como o mágico constrói uma experiência clara, convincente e memorável para quem assiste.
+A obra original continua sendo a referência principal. Este caderno é um material complementar de estudo.
 
-> **Nota:** este é um projeto independente de estudo. Não é uma edição oficial, não representa o autor ou a editora e não substitui a leitura da obra original.
+## Comece por aqui
 
-## 🧭 Mapa de estudo
+| Etapa | Material | O que você vai estudar |
+|---|---|---|
+| 00 | [Fundamentos e prólogo](estudos/00-fundamentos-e-prologo.md) | Apresentação como técnica, mistério, experiência emocional e construção narrativa. |
+| 01 | [Parte I — O efeito: clareza](estudos/01-parte-i-clareza.md) | Como fazer o público entender exatamente o que aconteceu, sem sobrecarregá-lo. |
 
-A obra organiza suas discussões em quatro grandes eixos. Este repositório usa esses eixos como orientação para as futuras anotações:
+## Mapa completo da obra
 
-| Eixo | Temas abordados |
-|---|---|
-| **1. O efeito** | Clareza, convicção, sugestão, significado, conflito e estrutura dramática. |
-| **2. O personagem** | Construção da identidade do artista, comunicação do personagem e estilo de apresentação. |
-| **3. A atuação** | Estrutura de uma apresentação, unidade, variedade e situações informais. |
-| **4. O público** | Testes de apresentação, tempo, ritmo, atenção, interação, assistentes, interrupções e imprevistos. |
+A sequência abaixo acompanha a estrutura apresentada no sumário da edição consultada. Os títulos em português são equivalentes de estudo, não uma edição publicada pelo autor.
 
-### Ideias centrais
+### Fundamentos
+- Introdução — A arte da apresentação como técnica.
+- Prólogo — Uma pequena teoria:
+  - A mágica como mistério.
+  - Como alcançar as emoções.
+  - A mágica como arte narrativa.
 
-- **Clareza:** o público precisa compreender o que aconteceu para perceber a força do efeito.
-- **Convicção:** as condições apresentadas devem sustentar a sensação de que o impossível realmente ocorreu.
-- **Mistério:** a experiência mágica deve provocar assombro, não se limitar a um quebra-cabeça.
-- **Apresentação:** as escolhas teatrais e psicológicas podem aumentar o impacto do efeito.
-- **Público:** a reação dos espectadores faz parte da construção da experiência, e não é um detalhe separado da atuação.
+### Parte I — O efeito
+1. **Clareza** — compreensão do efeito, interpretação, seleção de informações e técnicas para facilitar o entendimento.
+2. **Convicção** — preparação das condições, grau de crença do público e elementos que tornam uma situação convincente.
+3. **Sugestão** — prestígio, atmosfera, reforço, desejo e sugestões explícitas ou implícitas.
+4. **Significado substancial** — temas e assuntos que dão peso humano ao efeito, além do objeto ou método utilizado.
+5. **Significado situacional** — conflito, risco, participação e circunstâncias que fazem o efeito importar naquele momento.
+6. **Estrutura dramática** — abertura, progressão, surpresa, suspense e clímax.
 
-As descrições acima são sínteses de estudo, não traduções de páginas do livro.
+### Parte II — O personagem
+7. **As funções do personagem** — relação entre a identidade do artista, o efeito e o interesse do público.
+8. **Criação do personagem** — descoberta de uma identidade cênica coerente e compatível com a pessoa real.
+9. **Comunicação do personagem** — roupa, fala, ações e objetos como sinais de personalidade.
+10. **Estilo** — elementos, desenvolvimento, naturalidade e escolhas conscientes de apresentação.
 
-## 🗣️ Diretrizes de tradução e terminologia
+### Parte III — A atuação
+11. **Estrutura** — abertura, desenvolvimento e encerramento de uma sequência.
+12. **Unidade** — coerência entre objetos, tema e motivos recorrentes.
+13. **Variedade** — diferenças de tema, objetos e construção dramática para evitar monotonia.
+14. **A apresentação informal** — adaptação da mágica a situações espontâneas e sociais.
 
-Quando houver autorização para traduzir e publicar trechos mais extensos, a tradução deverá seguir estes critérios:
+### Parte IV — O público
+15. **Testes com o público** — realidade prática, consenso, retorno dos espectadores e avaliação da apresentação.
+16. **O fator tempo** — timing, ritmo e andamento.
+17. **Imediatismo** — espontaneidade planejada, respostas provocadas e interação.
+18. **Controle da atenção** — condução do foco e administração de distrações.
+19. **Públicos** — atenção, tamanho do grupo e diferenças entre espectadores.
+20. **Assistentes** — escolha, participação e condução de voluntários.
+21. **Interferências e espectadores difíceis** — psicologia das interrupções e como preservar a apresentação.
+22. **O inesperado** — preparação, erros, revisão e distrações imprevistas.
 
-1. **Fidelidade ao sentido:** preservar a ideia do autor, sem adaptar conceitos a ponto de alterar o argumento.
-2. **Português brasileiro natural:** evitar construções artificiais e traduções palavra por palavra quando prejudicarem a leitura.
-3. **Vocabulário consistente:** usar a mesma tradução para um conceito ao longo do material.
-4. **Termos técnicos:** manter o termo original entre parênteses na primeira ocorrência quando isso ajudar o leitor.
-5. **Estrutura:** preservar títulos, relações entre seções e exemplos apenas nos materiais cuja reprodução esteja autorizada.
+### Apêndices
+- Princípios reunidos pelo autor.
+- Glossário.
 
-### Glossário inicial
+## Como cada capítulo será estudado
 
-| Termo original | Equivalente de estudo em PT-BR |
-|---|---|
-| Showmanship | Arte da apresentação / domínio da apresentação |
-| Close-up magic | Mágica de proximidade (*close-up*) |
-| Effect | Efeito |
-| Routine | Rotina |
-| Patter | Texto de apresentação / fala do mágico |
-| Misdirection | Desvio de atenção |
-| Conviction | Convicção |
-| Climax | Clímax |
+Cada etapa aprofundada seguirá este formato:
 
-As equivalências são escolhas terminológicas de trabalho e poderão ser refinadas conforme o contexto.
+1. **Ideia central** — o princípio explicado em linguagem direta.
+2. **Por que isso importa** — o efeito do princípio sobre a experiência do espectador.
+3. **Como aplicar** — decisões de apresentação que podem ser testadas.
+4. **Exemplo didático** — situação curta, criada para este caderno.
+5. **Erro comum** — o que costuma enfraquecer a experiência.
+6. **Exercício prático** — uma maneira de revisar a própria rotina.
+7. **Resumo visual** — esquema original para memorizar as relações entre as ideias.
 
-## 📌 Progresso
+Os exemplos identificados como didáticos são criações deste material. Eles não são transcrições nem reconstituições dos exemplos narrados no livro.
 
-- [x] Identificação da obra e de seus eixos principais.
-- [x] Estrutura inicial de estudo em português.
-- [x] Glossário terminológico inicial.
-- [ ] Resumos autorais organizados por seção.
-- [ ] Revisão colaborativa da terminologia.
-- [ ] Verificação de autorização antes de qualquer publicação de tradução extensa.
+## Diagramas originais
 
-## ⚖️ Direitos autorais e uso responsável
+**Da técnica ao impacto:**  
+![Diagrama: da técnica à experiência do público](assets/fluxo-da-experiencia.svg)
 
-**Strong Magic** é uma obra protegida por direitos autorais. A própria página de direitos autorais da edição consultada informa que os direitos são reservados e que a reprodução ou transmissão de partes da publicação requer autorização por escrito.
+**Clareza do efeito:**  
+![Diagrama: etapas para tornar um efeito claro](assets/camadas-da-clareza.svg)
 
-Por esse motivo, este repositório não disponibiliza o PDF, uma cópia do livro ou sua tradução integral. O conteúdo publicado aqui deve se limitar a material original de estudo — como resumos, comentários, explicações e glossário — e a citações breves usadas de maneira legítima e contextualizada.
+Os diagramas são ilustrações conceituais feitas para este caderno; não são imagens extraídas da obra.
 
-Uma tradução extensa só deverá ser publicada mediante autorização expressa do titular dos direitos. A atribuição de autoria, por si só, não substitui essa autorização.
+## Critério editorial
 
-## 📚 Referência bibliográfica
+- Português brasileiro natural, sem traduzir expressões palavra por palavra quando isso distorcer o conceito.
+- Terminologia consistente: quando necessário, o termo original aparece junto da primeira explicação.
+- Fidelidade às ideias e à sequência argumentativa, sem copiar a redação.
+- Exemplos próprios, curtos e claramente identificados.
+- Separação entre o que o livro sustenta e as observações didáticas acrescentadas neste caderno.
 
-**Ortiz, Darwin.** *Strong Magic: Creative Showmanship for the Close-Up Magician*. Editado por Richard Kaufman, Matthew Field e Mark Phillips. Kaufman and Company, 1994. Página de direitos autorais da edição consultada: © 1994, 1995.
+## Direitos autorais e referência
+
+**Ortiz, Darwin.** *Strong Magic: Creative Showmanship for the Close-Up Magician*. Editado por Richard Kaufman, Matthew Field e Mark Phillips. Kaufman and Company, 1994. A edição consultada traz aviso de direitos autorais de 1994/1995.
+
+Este repositório não distribui o PDF, não reproduz o livro e não se apresenta como tradução autorizada. A publicação de uma tradução extensa ou de imagens originais da edição exige autorização do titular dos direitos.
 
 ---
 
 <div align="center">
-  <sub>Projeto independente de estudo e organização de conceitos sobre mágica de close-up.</sub>
+  <sub>Material independente de estudo — conceitos explicados em PT-BR com redação e exemplos originais.</sub>
 </div>
