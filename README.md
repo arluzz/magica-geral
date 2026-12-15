@@ -636,7 +636,7 @@ A preparação reduz a quantidade de decisões conscientes necessárias durante 
 
 ---
 
-## Como transformar a leitura em ensaio
+### Como transformar a leitura em ensaio
 
 As ideias do livro se tornam úteis quando deixam de ser conceitos soltos e passam a orientar decisões sobre uma rotina real. Escolha um efeito e trabalhe nele em ciclos:
 
