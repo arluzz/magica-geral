@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R 62 0 R 64 0 R 66 0 R 68 0 R 70 0 R 72 0 R 74 0 R 76 0 R 78 0 R 80 0 R 82 0 R 84 0 R 86 0 R 88 0 R 90 0 R 92 0 R 94 0 R 96 0 R 98 0 R 100 0 R 102 0 R] /Count 48 >>
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R 62 0 R 64 0 R 66 0 R 68 0 R 70 0 R 72 0 R 74 0 R 76 0 R 78 0 R 80 0 R 82 0 R 84 0 R 86 0 R 88 0 R 90 0 R 92 0 R 94 0 R 96 0 R 98 0 R 100 0 R] /Count 47 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
@@ -36,7 +36,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 432 648] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R >>
 endobj
 9 0 obj
-<< /Length 9960 >>
+<< /Length 9746 >>
 stream
 q 0.992 0.987 0.973 rg 0 0 432 648 re f Q
 BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 58.00 621.00 Tm (STRONG MAGIC) Tj ET
@@ -132,9 +132,6 @@ q 0.72 0.66 0.57 RG 0.2 w 70 173 m 374 173 l S Q
 BT /F1 9 Tf 0.16 0.14 0.12 rg 1 0 0 1 70.00 162.00 Tm (O inesperado) Tj ET
 BT /F1 9 Tf 0.48 0.43 0.37 rg 1 0 0 1 365.00 162.00 Tm (45) Tj ET
 q 0.72 0.66 0.57 RG 0.2 w 70 159 m 374 159 l S Q
-BT /F1 9 Tf 0.16 0.14 0.12 rg 1 0 0 1 70.00 148.00 Tm (Como transformar a leitura em ensaio) Tj ET
-BT /F1 9 Tf 0.48 0.43 0.37 rg 1 0 0 1 365.00 148.00 Tm (47) Tj ET
-q 0.72 0.66 0.57 RG 0.2 w 70 145 m 374 145 l S Q
 BT /F1 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 210 23 Tm (02) Tj ET
 endstream
 endobj
@@ -1800,13 +1797,63 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 432 648] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 95 0 R >>
 endobj
 97 0 obj
-<< /Length 352 >>
+<< /Length 11723 >>
 stream
 q 0.992 0.987 0.973 rg 0 0 432 648 re f Q
 BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 58.00 621.00 Tm (STRONG MAGIC) Tj ET
 BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 333.24 621.00 Tm (O inesperado) Tj ET
 q 0.72 0.66 0.57 RG 0.45 w 58 612 m 374 612 l S Q
 q 0.72 0.66 0.57 RG 0.45 w 58 580 m 374 580 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 553.00 Tm /F1 15.2 Tf (Como) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (transformar) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (a) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (leitura) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (em) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (ensaio) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 70.00 531.00 Tm /F1 11.3 Tf (As) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ideias) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (do) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (livro) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (se) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (tornam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (úteis) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (deixam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (de) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ser) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (conceitos) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 516.60 Tm /F1 11.3 Tf (soltos) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (passam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (a) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (orientar) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (decisões) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (sobre) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (uma) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (rotina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (real.) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (Escolha) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 502.20 Tm /F1 11.3 Tf (um) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (efeito) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (trabalhe) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (nele) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (em) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ciclos:) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 482.80 Tm (1.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 482.80 Tm /F2 10.9 Tf (Compreensão:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (escreva) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (público) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (deve) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entender) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (no) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (início,) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 468.80 Tm /F1 10.9 Tf (durante) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (desenvolvimento) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (no) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (resultado.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 451.80 Tm (2.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 451.80 Tm /F2 10.9 Tf (Convicção:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (identifique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (quais) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (condições) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (precisam) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (parecer) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 437.80 Tm /F1 10.9 Tf (verdadeiras) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (mantê-las) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (presentes) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (até) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (revelação.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 420.80 Tm (3.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 420.80 Tm /F2 10.9 Tf (Significado:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (descubra) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (por) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (efeito) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (importa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (situação) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 406.80 Tm /F1 10.9 Tf (humana) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pode) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (torná-lo) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (mais) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (envolvente.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 389.80 Tm (4.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 389.80 Tm /F2 10.9 Tf (Personagem:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (verifique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (se) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (fala,) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (os) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (gestos) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (as) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (escolhas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (combinam) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 375.80 Tm /F1 10.9 Tf (com) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pessoa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (você) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (apresenta) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (ao) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (público.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 358.80 Tm (5.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 358.80 Tm /F2 10.9 Tf (Estrutura:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (decida) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (rotina) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (começa,) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (cresce) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (termina.) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (Corte) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 344.80 Tm /F1 10.9 Tf (etapas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (contribuem.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 327.80 Tm (6.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 327.80 Tm /F2 10.9 Tf (Atenção) Tj /F2 10.9 Tf ( ) Tj /F2 10.9 Tf (e) Tj /F2 10.9 Tf ( ) Tj /F2 10.9 Tf (tempo:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (planeje) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (foco) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (do) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (espectador) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (intervalo) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entre) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 313.80 Tm /F1 10.9 Tf (os) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (momentos) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (importantes.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 296.80 Tm (7.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 296.80 Tm /F2 10.9 Tf (Teste:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (apresente) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (para) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pessoas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (conhecem) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (método) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 282.80 Tm /F1 10.9 Tf (observe) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (realmente) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entenderam.) Tj ET
+BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 265.80 Tm (8.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 265.80 Tm /F2 10.9 Tf (Recuperação:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (ensaie) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (rotina) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (inteira) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pratique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (continuar) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (quando) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 251.80 Tm /F1 10.9 Tf (alguma) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (coisa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (acontece) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (planejado.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 227.80 Tm /F1 15.2 Tf (Um) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (roteiro) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (de) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (revisão) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 205.80000000000007 m 374 205.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 193.80 Tm /F2 9.5 Tf (Pergunta) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 193.80 Tm /F2 9.5 Tf (O) Tj /F2 9.5 Tf ( ) Tj /F2 9.5 Tf (que) Tj /F2 9.5 Tf ( ) Tj /F2 9.5 Tf (observar) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 185.80000000000007 m 374 185.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 173.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (efeito) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (claro?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 173.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (consegue) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (explicar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (que) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (aconteceu?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 165.80000000000007 m 374 165.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 153.80 Tm /F1 9.2 Tf (As) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (condições) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (são) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 153.80 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (situação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (inicial) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (continua) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (presente) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (na) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (memória?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 141.80 Tm /F1 9.2 Tf (convincentes?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 133.80000000000007 m 374 133.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 121.80 Tm /F1 9.2 Tf (Existe) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (significado?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 121.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (resultado) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (importa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (além) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (do) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (segredo) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (técnico?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 113.80000000000007 m 374 113.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 101.80 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (apresentação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tem) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 101.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (performer) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (parece) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (a) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (mesma) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (pessoa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (do) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (início) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ao) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 89.80 Tm /F1 9.2 Tf (identidade?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 89.80 Tm /F1 9.2 Tf (fim?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 81.80000000000007 m 374 81.80000000000007 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 69.80 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sequência) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (cresce?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 69.80 Tm /F1 9.2 Tf (Cada) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (fase) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (prepara) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ou) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (supera) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (a) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (anterior?) Tj ET
 BT /F1 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 210 23 Tm (46) Tj ET
 endstream
 endobj
@@ -1814,51 +1861,39 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 432 648] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 97 0 R >>
 endobj
 99 0 obj
-<< /Length 9453 >>
+<< /Length 6359 >>
 stream
 q 0.992 0.987 0.973 rg 0 0 432 648 re f Q
 BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 58.00 621.00 Tm (STRONG MAGIC) Tj ET
-BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 254.60 621.00 Tm (Como transformar a leitura em ensaio) Tj ET
+BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 333.24 621.00 Tm (O inesperado) Tj ET
 q 0.72 0.66 0.57 RG 0.45 w 58 612 m 374 612 l S Q
-BT /F2 9 Tf 0.43 0.33 0.23 rg 1 0 0 1 58.00 555.00 Tm (CAPÍTULO) Tj ET
-BT /F2 9 Tf 0.43 0.33 0.23 rg 1 0 0 1 364.69 555.00 Tm (23) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 518.00 Tm /F1 23 Tf (Como) Tj /F1 23 Tf ( ) Tj /F1 23 Tf (transformar) Tj /F1 23 Tf ( ) Tj /F1 23 Tf (a) Tj /F1 23 Tf ( ) Tj /F1 23 Tf (leitura) Tj /F1 23 Tf ( ) Tj /F1 23 Tf (em) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 491.00 Tm /F1 23 Tf (ensaio) Tj ET
-q 0.43 0.33 0.23 RG 0.7 w 58 462 m 374 462 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 70.00 436.00 Tm /F1 11.3 Tf (As) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ideias) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (do) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (livro) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (se) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (tornam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (úteis) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (deixam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (de) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ser) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (conceitos) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 421.60 Tm /F1 11.3 Tf (soltos) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (passam) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (a) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (orientar) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (decisões) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (sobre) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (uma) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (rotina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (real.) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (Escolha) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 407.20 Tm /F1 11.3 Tf (um) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (efeito) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (trabalhe) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (nele) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (em) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ciclos:) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 387.80 Tm (1.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 387.80 Tm /F2 10.9 Tf (Compreensão:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (escreva) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (público) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (deve) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entender) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (no) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (início,) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 373.80 Tm /F1 10.9 Tf (durante) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (desenvolvimento) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (no) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (resultado.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 356.80 Tm (2.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 356.80 Tm /F2 10.9 Tf (Convicção:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (identifique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (quais) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (condições) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (precisam) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (parecer) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 342.80 Tm /F1 10.9 Tf (verdadeiras) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (mantê-las) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (presentes) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (até) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (revelação.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 325.80 Tm (3.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 325.80 Tm /F2 10.9 Tf (Significado:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (descubra) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (por) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (efeito) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (importa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (situação) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 311.80 Tm /F1 10.9 Tf (humana) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pode) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (torná-lo) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (mais) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (envolvente.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 294.80 Tm (4.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 294.80 Tm /F2 10.9 Tf (Personagem:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (verifique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (se) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (fala,) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (os) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (gestos) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (as) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (escolhas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (combinam) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 280.80 Tm /F1 10.9 Tf (com) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pessoa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (você) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (apresenta) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (ao) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (público.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 263.80 Tm (5.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 263.80 Tm /F2 10.9 Tf (Estrutura:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (decida) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (rotina) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (começa,) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (cresce) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (termina.) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (Corte) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 249.80 Tm /F1 10.9 Tf (etapas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (contribuem.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 232.80 Tm (6.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 232.80 Tm /F2 10.9 Tf (Atenção) Tj /F2 10.9 Tf ( ) Tj /F2 10.9 Tf (e) Tj /F2 10.9 Tf ( ) Tj /F2 10.9 Tf (tempo:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (planeje) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (foco) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (do) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (espectador) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (intervalo) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entre) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 218.80 Tm /F1 10.9 Tf (os) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (momentos) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (importantes.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 201.80 Tm (7.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 201.80 Tm /F2 10.9 Tf (Teste:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (apresente) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (para) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pessoas) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (conhecem) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (método) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 187.80 Tm /F1 10.9 Tf (observe) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (o) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (que) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (realmente) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (entenderam.) Tj ET
-BT /F2 10.5 Tf 0.43 0.33 0.23 rg 1 0 0 1 59.00 170.80 Tm (8.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 170.80 Tm /F2 10.9 Tf (Recuperação:) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (ensaie) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (a) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (rotina) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (inteira) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (e) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (pratique) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (continuar) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (quando) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 76.00 156.80 Tm /F1 10.9 Tf (alguma) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (coisa) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (não) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (acontece) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (como) Tj /F1 10.9 Tf ( ) Tj /F1 10.9 Tf (planejado.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 132.80 Tm /F1 15.2 Tf (Um) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (roteiro) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (de) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (revisão) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 110.80000000000007 m 374 110.80000000000007 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 98.80 Tm /F2 9.5 Tf (Pergunta) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 98.80 Tm /F2 9.5 Tf (O) Tj /F2 9.5 Tf ( ) Tj /F2 9.5 Tf (que) Tj /F2 9.5 Tf ( ) Tj /F2 9.5 Tf (observar) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 90.80000000000007 m 374 90.80000000000007 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 78.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (efeito) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (claro?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 78.80 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (consegue) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (explicar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (que) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (aconteceu?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 584 m 374 584 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 572.00 Tm /F1 9.2 Tf (Há) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (variedade?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 572.00 Tm /F1 9.2 Tf (Os) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (efeitos) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (oferecem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (experiências) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (diferentes) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sem) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 560.00 Tm /F1 9.2 Tf (perder) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (unidade?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 552 m 374 552 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 540.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tempo) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (funciona?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 540.00 Tm /F1 9.2 Tf (As) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (pausas) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (criam) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (expectativa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (em) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (vez) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (de) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (espera) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (vazia?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 532 m 374 532 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 520.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (atenção) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (conduzida?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 520.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sabe) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (onde) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (olhar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (e) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (que) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (acompanhar?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 512 m 374 512 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 500.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (bem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tratado?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 500.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (participação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (clara) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (e) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (respeitosa?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 492 m 374 492 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 480.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (rotina) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (resiste) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ao) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 480.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (performer) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (consegue) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (continuar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (perder) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 468.00 Tm /F1 9.2 Tf (imprevisto?) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 468.00 Tm /F1 9.2 Tf (controle?) Tj ET
+q 0.72 0.66 0.57 RG 0.35 w 58 460 m 374 460 l S Q
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 439.00 Tm /F1 15.2 Tf (A) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (ideia) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (que) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (une) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (os) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (22) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (capítulos) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 70.00 417.00 Tm /F1 11.3 Tf (A) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mágica) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (não) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (termina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (método) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (produz) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (acontecimento.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 402.60 Tm /F1 11.3 Tf (Ela) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (termina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (espectador) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (compreende) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (que) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (aconteceu,) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 388.20 Tm /F1 11.3 Tf (sente) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (a) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (força) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (daquele) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (momento) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (leva) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (consigo) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (uma) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (lembrança.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 373.80 Tm /F1 11.3 Tf (Clareza,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (convicção,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (significado,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (personagem,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (estrutura,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ritmo) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 359.40 Tm /F1 11.3 Tf (atenção) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (são) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ferramentas) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (diferentes) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (para) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (construir) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (essa) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (experiência.) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 345.00 Tm /F1 11.3 Tf (O) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (trabalho) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (do) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mágico) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (é) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (fazer) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (com) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (que) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (todas) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (apontem) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (para) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mesmo) Tj ET
+BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 330.60 Tm /F1 11.3 Tf (efeito.) Tj ET
 BT /F1 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 210 23 Tm (47) Tj ET
 endstream
 endobj
@@ -1866,171 +1901,114 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 432 648] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 99 0 R >>
 endobj
 101 0 obj
-<< /Length 8702 >>
-stream
-q 0.992 0.987 0.973 rg 0 0 432 648 re f Q
-BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 58.00 621.00 Tm (STRONG MAGIC) Tj ET
-BT /F3 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 254.60 621.00 Tm (Como transformar a leitura em ensaio) Tj ET
-q 0.72 0.66 0.57 RG 0.45 w 58 612 m 374 612 l S Q
-q 0.72 0.66 0.57 RG 0.35 w 58 584 m 374 584 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 572.00 Tm /F1 9.2 Tf (As) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (condições) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (são) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 572.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (situação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (inicial) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (continua) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (presente) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (na) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (memória?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 560.00 Tm /F1 9.2 Tf (convincentes?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 552 m 374 552 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 540.00 Tm /F1 9.2 Tf (Existe) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (significado?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 540.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (resultado) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (importa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (além) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (do) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (segredo) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (técnico?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 532 m 374 532 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 520.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (apresentação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tem) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 520.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (performer) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (parece) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (a) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (mesma) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (pessoa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (do) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (início) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ao) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 508.00 Tm /F1 9.2 Tf (identidade?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 508.00 Tm /F1 9.2 Tf (fim?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 500 m 374 500 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 488.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sequência) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (cresce?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 488.00 Tm /F1 9.2 Tf (Cada) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (fase) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (prepara) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ou) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (supera) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (a) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (anterior?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 480 m 374 480 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 468.00 Tm /F1 9.2 Tf (Há) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (variedade?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 468.00 Tm /F1 9.2 Tf (Os) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (efeitos) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (oferecem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (experiências) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (diferentes) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sem) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 456.00 Tm /F1 9.2 Tf (perder) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (unidade?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 448 m 374 448 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 436.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tempo) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (funciona?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 436.00 Tm /F1 9.2 Tf (As) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (pausas) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (criam) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (expectativa) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (em) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (vez) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (de) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (espera) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (vazia?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 428 m 374 428 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 416.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (atenção) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (conduzida?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 416.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sabe) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (onde) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (olhar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (e) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (que) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (acompanhar?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 408 m 374 408 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 396.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (público) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (bem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (tratado?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 396.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (participação) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (é) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (clara) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (e) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (respeitosa?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 388 m 374 388 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 376.00 Tm /F1 9.2 Tf (A) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (rotina) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (resiste) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (ao) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 376.00 Tm /F1 9.2 Tf (O) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (performer) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (consegue) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (continuar) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (sem) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (perder) Tj /F1 9.2 Tf ( ) Tj /F1 9.2 Tf (o) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 364.00 Tm /F1 9.2 Tf (imprevisto?) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 170.00 364.00 Tm /F1 9.2 Tf (controle?) Tj ET
-q 0.72 0.66 0.57 RG 0.35 w 58 356 m 374 356 l S Q
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 335.00 Tm /F1 15.2 Tf (A) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (ideia) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (que) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (une) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (os) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (22) Tj /F1 15.2 Tf ( ) Tj /F1 15.2 Tf (capítulos) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 70.00 313.00 Tm /F1 11.3 Tf (A) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mágica) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (não) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (termina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (método) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (produz) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (acontecimento.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 298.60 Tm /F1 11.3 Tf (Ela) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (termina) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (quando) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (espectador) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (compreende) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (que) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (aconteceu,) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 284.20 Tm /F1 11.3 Tf (sente) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (a) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (força) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (daquele) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (momento) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (leva) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (consigo) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (uma) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (lembrança.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 269.80 Tm /F1 11.3 Tf (Clareza,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (convicção,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (significado,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (personagem,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (estrutura,) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ritmo) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (e) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 255.40 Tm /F1 11.3 Tf (atenção) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (são) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (ferramentas) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (diferentes) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (para) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (construir) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (essa) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (experiência.) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 241.00 Tm /F1 11.3 Tf (O) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (trabalho) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (do) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mágico) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (é) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (fazer) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (com) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (que) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (todas) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (apontem) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (para) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (o) Tj /F1 11.3 Tf ( ) Tj /F1 11.3 Tf (mesmo) Tj ET
-BT 0.16 0.14 0.12 rg 1 0 0 1 58.00 226.60 Tm /F1 11.3 Tf (efeito.) Tj ET
-BT /F1 8 Tf 0.48 0.43 0.37 rg 1 0 0 1 210 23 Tm (48) Tj ET
-endstream
-endobj
-102 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 432 648] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 101 0 R >>
-endobj
-103 0 obj
 << /Title (Strong Magic — Caderno de estudo em português) /Author (Caderno de estudo) /Subject (Showmanship e apresentação mágica) >>
 endobj
 xref
-0 104
+0 102
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000447 00000 n 
-0000000546 00000 n 
-0000000644 00000 n 
-0000000744 00000 n 
-0000000848 00000 n 
-0000001688 00000 n 
-0000001844 00000 n 
-0000011855 00000 n 
-0000012012 00000 n 
-0000022901 00000 n 
-0000023059 00000 n 
-0000035874 00000 n 
-0000036032 00000 n 
-0000048092 00000 n 
-0000048250 00000 n 
-0000060379 00000 n 
-0000060537 00000 n 
-0000072616 00000 n 
-0000072774 00000 n 
-0000085255 00000 n 
-0000085413 00000 n 
-0000092061 00000 n 
-0000092219 00000 n 
-0000103310 00000 n 
-0000103468 00000 n 
-0000116531 00000 n 
-0000116689 00000 n 
-0000130275 00000 n 
-0000130433 00000 n 
-0000143283 00000 n 
-0000143441 00000 n 
-0000155250 00000 n 
-0000155408 00000 n 
-0000167363 00000 n 
-0000167521 00000 n 
-0000180515 00000 n 
-0000180673 00000 n 
-0000191797 00000 n 
-0000191955 00000 n 
-0000204117 00000 n 
-0000204275 00000 n 
-0000211798 00000 n 
-0000211956 00000 n 
-0000212554 00000 n 
-0000212712 00000 n 
-0000224604 00000 n 
-0000224762 00000 n 
-0000225905 00000 n 
-0000226063 00000 n 
-0000237761 00000 n 
-0000237919 00000 n 
-0000248913 00000 n 
-0000249071 00000 n 
-0000260523 00000 n 
-0000260681 00000 n 
-0000261091 00000 n 
-0000261249 00000 n 
-0000261857 00000 n 
-0000262015 00000 n 
-0000273507 00000 n 
-0000273665 00000 n 
-0000284499 00000 n 
-0000284657 00000 n 
-0000294953 00000 n 
-0000295111 00000 n 
-0000295725 00000 n 
-0000295883 00000 n 
-0000306110 00000 n 
-0000306268 00000 n 
-0000317084 00000 n 
-0000317242 00000 n 
-0000327409 00000 n 
-0000327567 00000 n 
-0000337002 00000 n 
-0000337160 00000 n 
-0000346185 00000 n 
-0000346343 00000 n 
-0000346945 00000 n 
-0000347103 00000 n 
-0000358068 00000 n 
-0000358226 00000 n 
-0000368506 00000 n 
-0000368664 00000 n 
-0000378294 00000 n 
-0000378452 00000 n 
-0000388871 00000 n 
-0000389029 00000 n 
-0000399220 00000 n 
-0000399378 00000 n 
-0000409494 00000 n 
-0000409652 00000 n 
-0000419925 00000 n 
-0000420083 00000 n 
-0000431278 00000 n 
-0000431436 00000 n 
-0000431839 00000 n 
-0000431997 00000 n 
-0000441502 00000 n 
-0000441661 00000 n 
-0000450416 00000 n 
-0000450576 00000 n 
+0000000439 00000 n 
+0000000538 00000 n 
+0000000636 00000 n 
+0000000736 00000 n 
+0000000840 00000 n 
+0000001680 00000 n 
+0000001836 00000 n 
+0000011633 00000 n 
+0000011790 00000 n 
+0000022679 00000 n 
+0000022837 00000 n 
+0000035652 00000 n 
+0000035810 00000 n 
+0000047870 00000 n 
+0000048028 00000 n 
+0000060157 00000 n 
+0000060315 00000 n 
+0000072394 00000 n 
+0000072552 00000 n 
+0000085033 00000 n 
+0000085191 00000 n 
+0000091839 00000 n 
+0000091997 00000 n 
+0000103088 00000 n 
+0000103246 00000 n 
+0000116309 00000 n 
+0000116467 00000 n 
+0000130053 00000 n 
+0000130211 00000 n 
+0000143061 00000 n 
+0000143219 00000 n 
+0000155028 00000 n 
+0000155186 00000 n 
+0000167141 00000 n 
+0000167299 00000 n 
+0000180293 00000 n 
+0000180451 00000 n 
+0000191575 00000 n 
+0000191733 00000 n 
+0000203895 00000 n 
+0000204053 00000 n 
+0000211576 00000 n 
+0000211734 00000 n 
+0000212332 00000 n 
+0000212490 00000 n 
+0000224382 00000 n 
+0000224540 00000 n 
+0000225683 00000 n 
+0000225841 00000 n 
+0000237539 00000 n 
+0000237697 00000 n 
+0000248691 00000 n 
+0000248849 00000 n 
+0000260301 00000 n 
+0000260459 00000 n 
+0000260869 00000 n 
+0000261027 00000 n 
+0000261635 00000 n 
+0000261793 00000 n 
+0000273285 00000 n 
+0000273443 00000 n 
+0000284277 00000 n 
+0000284435 00000 n 
+0000294731 00000 n 
+0000294889 00000 n 
+0000295503 00000 n 
+0000295661 00000 n 
+0000305888 00000 n 
+0000306046 00000 n 
+0000316862 00000 n 
+0000317020 00000 n 
+0000327187 00000 n 
+0000327345 00000 n 
+0000336780 00000 n 
+0000336938 00000 n 
+0000345963 00000 n 
+0000346121 00000 n 
+0000346723 00000 n 
+0000346881 00000 n 
+0000357846 00000 n 
+0000358004 00000 n 
+0000368284 00000 n 
+0000368442 00000 n 
+0000378072 00000 n 
+0000378230 00000 n 
+0000388649 00000 n 
+0000388807 00000 n 
+0000398998 00000 n 
+0000399156 00000 n 
+0000409272 00000 n 
+0000409430 00000 n 
+0000419703 00000 n 
+0000419861 00000 n 
+0000431056 00000 n 
+0000431214 00000 n 
+0000442990 00000 n 
+0000443148 00000 n 
+0000449559 00000 n 
+0000449718 00000 n 
 trailer
-<< /Size 104 /Root 1 0 R /Info 103 0 R >>
+<< /Size 102 /Root 1 0 R /Info 101 0 R >>
 startxref
-450727
+449869
 %%EOF
